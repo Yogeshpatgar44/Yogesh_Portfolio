@@ -6,6 +6,9 @@ import About from "./components/About/About";
 import Projects from "./components/Projects/Projects";
 import Footer from "./components/Footer";
 import Resume from "./components/Resume/ResumeNew";
+import Blogs from "./components/Blog/Blogs";
+import BlogForm from "./components/Blog/BlogForm";
+import BlogDetail from "./components/Blog/BlogDetail";
 import {
   BrowserRouter as Router,
   Route,
@@ -39,6 +42,10 @@ function App() {
           <Route path="/project" element={<Projects />} />
           <Route path="/about" element={<About />} />
           <Route path="/resume" element={<Resume />} />
+          <Route path="/blog" element={<Blogs />} />
+          <Route path="/blog/create" element={<BlogForm isEdit={false} />} />
+          <Route path="/blog/edit/:id" element={<BlogForm isEdit={true} />} />
+          <Route path="/blog/:id" element={<BlogDetail />} />
           <Route path="*" element={<Navigate to="/"/>} />
         </Routes>
         <Footer />

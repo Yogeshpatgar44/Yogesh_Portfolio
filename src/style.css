@@ -741,3 +741,52 @@ button:focus {
 .fork-btn-inner::after {
   display: none !important;
 }
+
+/* --------- */
+/* Blog */
+/* --------- */
+.blog-section {
+  position: relative !important;
+  padding-top: 150px !important;
+  padding-bottom: 30px !important;
+  background-image: var(--section-background-color) !important;
+}
+
+.blog-create-btn {
+  font-size: 1.1em !important;
+  transition: all 0.3s ease 0s !important;
+}
+
+.blog-create-btn:hover {
+  transform: translateY(-2px) !important;
+}
+
+.blog-detail-card {
+  background-color: rgba(30, 20, 50, 0.7);
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 4px 5px 3px rgba(119, 53, 136, 0.459);
+  margin-top: 20px;
+}
+
+.blog-form .blog-input {
+  background-color: rgba(30, 20, 50, 0.8) !important;
+  border: 1px solid rgba(200, 137, 230, 0.4) !important;
+  color: white !important;
+  transition: border-color 0.3s ease !important;
+}
+
+.blog-form .blog-input:focus {
+  border-color: #c770f0 !important;
+  box-shadow: 0 0 5px rgba(199, 112, 240, 0.5) !important;
+}
+
+.blog-form .blog-input::placeholder {
+  color: #888 !important;
+}
+
+@media (max-width: 767px) {
+  .blog-detail-card {
+    padding: 20px;
+  }
+}
